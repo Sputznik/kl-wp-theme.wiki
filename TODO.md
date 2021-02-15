@@ -1,4 +1,3 @@
-* **Theme Customizer**
 * **Like Post**
 * **Post Views Count**
 * **GDPR Cookie Feature**
